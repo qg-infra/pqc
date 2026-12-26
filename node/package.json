@@ -1,0 +1,16 @@
+{
+  "name": "@qginfra/pqc",
+  "version": "0.1.0",
+  "description": "Post-quantum cryptography made simple: ML-KEM and X-Wing key encapsulation, HPKE (RFC 9180) sealing, ML-DSA signatures. Runs locally.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test.js" },
+  "dependencies": { "@noble/post-quantum": "0.8.1" },
+  "license": "Apache-2.0",
+  "homepage": "https://qginfra.com/docs/pqc",
+  "keywords": ["post-quantum", "ml-kem", "ml-dsa", "x-wing", "hpke", "kyber", "dilithium"]
+}
